@@ -2,6 +2,7 @@
     "name": "phumtech/laravel-cambodia-seeder",
     "description": "Cambodia geography seeder for Laravel",
     "type": "library",
+    "license": "MIT",
     "autoload": {
         "psr-4": {
             "Phumtech\\CambodiaSeeder\\": "src/",
