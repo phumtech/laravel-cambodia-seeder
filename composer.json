@@ -1,0 +1,20 @@
+{
+    "name": "phumtech/laravel-cambodia-seeder",
+    "description": "Cambodia geography seeder for Laravel",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Phumtech\\CambodiaSeeder\\": "src/",
+            "Phumtech\\CambodiaSeeder\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Phumtech\\CambodiaSeeder\\CambodiaServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
