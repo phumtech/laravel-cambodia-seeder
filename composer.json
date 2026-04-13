@@ -1,8 +1,36 @@
 {
     "name": "phumtech/laravel-cambodia-seeder",
-    "description": "Cambodia geography seeder for Laravel",
-    "type": "library",
+    "description": "A comprehensive Cambodia geography seeder for Laravel providing Provinces, Districts, and Communes data.",
+    "keywords": [
+        "cambodia",
+        "geography",
+        "laravel",
+        "seeder",
+        "provinces",
+        "districts",
+        "communes",
+        "phumtech",
+        "khmer",
+        "demographics"
+    ],
+    "homepage": "https://github.com/phumtech/laravel-cambodia-seeder",
     "license": "MIT",
+    "authors": [
+        {
+            "name": "phumtech",
+            "email": "chheanlymeng.dev@gmail.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/phumtech/laravel-cambodia-seeder/issues",
+        "source": "https://github.com/phumtech/laravel-cambodia-seeder"
+    },
+    "type": "library",
+    "require": {
+        "php": "^7.3|^8.0",
+        "illuminate/support": "^8.0|^9.0|^10.0|^11.0",
+        "illuminate/database": "^8.0|^9.0|^10.0|^11.0"
+    },
     "autoload": {
         "psr-4": {
             "Phumtech\\CambodiaSeeder\\": "src/",

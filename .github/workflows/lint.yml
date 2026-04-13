@@ -1,0 +1,25 @@
+name: Lint
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  php-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '7.3'
+          extensions: mbstring, dom, curl, libxml, zip
+
+      - name: Check Syntax
+        run: |
+          find src -name "*.php" -print0 | xargs -0 -n 1 php -l
+          find database -name "*.php" -print0 | xargs -0 -n 1 php -l
